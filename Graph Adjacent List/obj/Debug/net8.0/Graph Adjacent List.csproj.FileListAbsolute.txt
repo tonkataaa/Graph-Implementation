@@ -1,0 +1,14 @@
+C:\Users\anton\source\repos\Graph Adjacent List\Graph Adjacent List\bin\Debug\net8.0\Graph Adjacent List.exe
+C:\Users\anton\source\repos\Graph Adjacent List\Graph Adjacent List\bin\Debug\net8.0\Graph Adjacent List.deps.json
+C:\Users\anton\source\repos\Graph Adjacent List\Graph Adjacent List\bin\Debug\net8.0\Graph Adjacent List.runtimeconfig.json
+C:\Users\anton\source\repos\Graph Adjacent List\Graph Adjacent List\bin\Debug\net8.0\Graph Adjacent List.dll
+C:\Users\anton\source\repos\Graph Adjacent List\Graph Adjacent List\bin\Debug\net8.0\Graph Adjacent List.pdb
+C:\Users\anton\source\repos\Graph Adjacent List\Graph Adjacent List\obj\Debug\net8.0\Graph Adjacent List.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anton\source\repos\Graph Adjacent List\Graph Adjacent List\obj\Debug\net8.0\Graph Adjacent List.AssemblyInfoInputs.cache
+C:\Users\anton\source\repos\Graph Adjacent List\Graph Adjacent List\obj\Debug\net8.0\Graph Adjacent List.AssemblyInfo.cs
+C:\Users\anton\source\repos\Graph Adjacent List\Graph Adjacent List\obj\Debug\net8.0\Graph Adjacent List.csproj.CoreCompileInputs.cache
+C:\Users\anton\source\repos\Graph Adjacent List\Graph Adjacent List\obj\Debug\net8.0\Graph Adjacent List.dll
+C:\Users\anton\source\repos\Graph Adjacent List\Graph Adjacent List\obj\Debug\net8.0\refint\Graph Adjacent List.dll
+C:\Users\anton\source\repos\Graph Adjacent List\Graph Adjacent List\obj\Debug\net8.0\Graph Adjacent List.pdb
+C:\Users\anton\source\repos\Graph Adjacent List\Graph Adjacent List\obj\Debug\net8.0\Graph Adjacent List.genruntimeconfig.cache
+C:\Users\anton\source\repos\Graph Adjacent List\Graph Adjacent List\obj\Debug\net8.0\ref\Graph Adjacent List.dll
